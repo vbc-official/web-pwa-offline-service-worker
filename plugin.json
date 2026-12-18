@@ -1,0 +1,17 @@
+{
+  "name": "web-pwa-offline-service-worker",
+  "displayName": "Progressive Web App Caching, Offline Sync, and Service Workers (Caching PWA, Đồng bộ Offline và Service Workers)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-pwa-offline-service-worker",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Progressive Web App Caching, Offline Sync, and Service Workers | Caching PWA, Đồng bộ Offline và Service Workers - Triển khai Progressive Web App (PWA) ổn định với Workbox service",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-pwa-offline-service-worker (Caching PWA, Đồng bộ Offline và Service Workers) to my current task",
+    "Validate inputs and checklist for web-pwa-offline-service-worker"
+  ]
+}
